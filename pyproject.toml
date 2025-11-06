@@ -1,0 +1,21 @@
+[project]
+name = "tinkerbirds"
+version = "0.1.0"
+description = "Tools for analysing and resynthesising tinkerbird whistles."
+requires-python = ">=3.11"
+dependencies = [
+    "librosa>=0.11.0",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pyqt6>=6.9.1",
+    "scipy",
+    "soundfile",
+]
+
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+include = ["tinkerbirds*"]
+exclude = ["config", "reports", "soundsep2", "allopatric", "hybrids"]

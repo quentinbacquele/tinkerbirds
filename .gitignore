@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.pyc
+.mplconfig/
+.numba_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+uv.lock
+allopatric/
+hybrids/
+soundsep2/
+reports/
+figures/
+synthesized_songs/
+segment_analysis.png
+*.wav
+*.flac
+*.aiff
+*.aif
+*.mp3
+# Ignore bulky outputs but keep packaged assets
+outputs/
+logs/
+*.csv
+*.jsonl
+# Analysis scripts kept out of main distribution
+analyze_segments.py
+batch_detect_whistles.py
+code_sketches.py
+compare_populations.py
+evaluate_thresholds.py
+visualize_segments.py
+# Keep GUI assets under version control
+!tinkerbirds/gui/assets/**
